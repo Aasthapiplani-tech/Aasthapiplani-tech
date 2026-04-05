@@ -1,16 +1,18 @@
-## Hi there 👋
+# Hi, I'm Aastha Piplani
 
-<!--
-**Aasthapiplani-tech/Aasthapiplani-tech** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Cybersecurity student focused on Web & Cloud Security.
 
-Here are some ideas to get you started:
+## Skills
+- Web Security (OWASP Top 10)
+- Burp Suite, Nmap, OWASP ZAP
+- Python, Java, JavaScript
+- Linux, Git
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## Projects
+- Web Vulnerability Scanner
+- VAPT Report
+- Secure Login System
+
+## Goal
+Actively seeking Summer Internship in Cybersecurity / Software Development
+
