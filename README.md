@@ -8,11 +8,6 @@ Cybersecurity student focused on Web & Cloud Security.
 - Python, Java, JavaScript
 - Linux, Git
 
-## Projects
-- Web Vulnerability Scanner
-- VAPT Report
-- Secure Login System
-
 ## Goal
 Actively seeking Summer Internship in Cybersecurity / Software Development
 
